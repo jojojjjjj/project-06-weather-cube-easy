@@ -8,6 +8,19 @@
 #ifndef CONFIG_H
 #define CONFIG_H
 
+// ⚠️ 说明：本模板的宏名是给人看的配置清单，和标准固件 weather_cube.ino 里
+// 实际使用的变量名不一样。如果你直接照模板填宏、又不改固件，这些宏不会生效。
+// 标准固件用的是下面的变量，请把模板里的值手动填到对应变量里：
+//   HEFENG_API_KEY → 固件里的 keys（和风天气 API Key）
+//   CITY_CODE      → 固件里的 dq  （城市编号）
+//   BILIBILI_UID   → 固件里的 UID  （仅 B 站版需要）
+//   OLED_SCL / OLED_SDA → 固件里的 #define sck / #define sda（已设为 GPIO0 / GPIO2）
+// NTP_SERVER_IP / TIMEZONE / 更新间隔 这些固件里已经写死，本模板只作参考。
+//
+// Note: the macros below are a human-readable checklist. The standard firmware
+// (weather_cube.ino) uses plain variables instead, so filling the macros here
+// won't take effect unless you also paste the values into the firmware.
+
 // 和风天气 API Key
 // 申请地址: https://console.heweather.com/app/index
 // HeFeng Weather API Key - Get yours at https://console.qweather.com/

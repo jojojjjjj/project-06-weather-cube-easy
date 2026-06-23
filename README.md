@@ -149,7 +149,7 @@ project-06-weather-cube/
 │   ├── final-presentation.md              # 最终展示要求
 │   └── rubric.md                          # 详细评分表
 └── resources/
-    └── search-results.md                  # 资源搜索结果
+    └── jg.txt                         # 中文字库位图数据（OLED 显示用）
 ```
 
 ## 课程安排 | Course Schedule

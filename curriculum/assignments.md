@@ -1,4 +1,4 @@
-﻿# 作业说明 | Assignments Overview
+# 作业说明 | Assignments Overview
 
 > 本文档定义了天气魔方（Easy 难度）项目的全部作业。所有作业遵循 [ASSIGNMENT_DESIGN_STANDARD.md](../../example_course_course_work/ASSIGNMENT_DESIGN_STANDARD.md) 标准。
 
@@ -108,8 +108,8 @@ HW3（系统完善+交付）
 |-------------|-------------|-------------|------|
 | VCC (3.3V) | VCC | 红色 | 供电，**必须是 3.3V** |
 | GND | GND | 黑色 | 地线 |
-| GPIO4 | SDA | 绿色 | I2C 数据线 |
-| GPIO5 | SCL | 黄色 | I2C 时钟线 |
+| GPIO2 | SDA | 绿色 | I2C 数据线 |
+| GPIO0 | SCL | 黄色 | I2C 时钟线 |
 
 3. 检查接线：用手轻轻拉每根线，确认没有松动
 4. 将 ESP-01S 插入烧录器，烧录器开关拨到 UART 位置
@@ -284,7 +284,7 @@ void setup() {
   Serial.begin(115200);
   delay(100);
   Serial.println("=== I2C Debug Info ===");
-  Serial.print("SDA Pin: GPIO4, SCL Pin: GPIO5");
+  Serial.print("SDA Pin: GPIO2, SCL Pin: GPIO0");
   Serial.println();
 
   u8g2.begin();
@@ -320,7 +320,7 @@ void setup() {
 
 本项目使用 I2C 连接 OLED 而不是 SPI。从以下三个角度分析为什么 I2C 是更合适的选择：
 
-1. **引脚数量**：ESP-01S 只有 8 个引脚，其中可用的 GPIO 仅有 4 个（GPIO0/2/4/5）
+1. **引脚数量**：ESP-01S 只有 8 个引脚，其中可用的 GPIO 仅有 3 个（GPIO0/2，外加串口用的 GPIO3）
 2. **速度需求**：OLED 刷新天气信息，每 30 分钟才更新一次
 3. **多设备场景**：未来可能还要在 I2C 总线上挂载更多传感器
 

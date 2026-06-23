@@ -44,22 +44,9 @@ SSD1306 OLED 模块通常有 4 个引脚：
 | SCL | → | GPIO0 (D3) | 黄色 |
 | SDA | → | GPIO2 (D4) | 绿色 |
 
-> 注意：SCL 和 SDA 在代码中定义为 `D1` 和 `D2`，这是因为 ESP8266 Arduino Core 中 `D1` = GPIO5, `D2` = GPIO4。但实际上 ESP-01S 的 `D3` = GPIO0, `D4` = GPIO2。请以代码中的 `#define sck D1` 和 `#define sda D2` 对应的实际 GPIO 编号为准。
+> 代码里屏幕引脚定义为 `#define sck 0` / `#define sda 2`，对应的就是上表的 GPIO0 (SCL) 和 GPIO2 (SDA)。ESP-01S 可用的 GPIO 只有 GPIO0 和 GPIO2 这两个，接线时直接照表接即可。
 >
-> **更正**：ESP-01S 的引脚映射如下：
-> - D1 = GPIO5 → ESP-01S 没有引出 GPIO5！
-> - D3 = GPIO0 → ESP-01S 引脚 3
-> - D4 = GPIO2 → ESP-01S 引脚 2
->
-> **推荐接线方案**：将代码中的 `sck` 改为 `D3` (GPIO0)，`sda` 改为 `D4` (GPIO2)，即：
-> - OLED SCL → ESP-01S GPIO0 (引脚3)
-> - OLED SDA → ESP-01S GPIO2 (引脚2)
->
-> 并修改代码：
-> ```cpp
-> #define sck 0  // GPIO0 = ESP-01S pin 3
-> #define sda 2  // GPIO2 = ESP-01S pin 2
-> ```
+> GPIO0 = ESP-01S 引脚 3，GPIO2 = ESP-01S 引脚 2（参见上方引脚图）。
 
 ---
 

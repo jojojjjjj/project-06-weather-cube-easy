@@ -38,8 +38,8 @@ String  dq  = "101010100"; //填入城市编号  获取编号 https://where.hewe
 
 
 
-#define sck D1 /* 屏幕 */
-#define sda D2
+#define sck 0  /* 屏幕 SCL = GPIO0 = ESP-01S pin 3 */
+#define sda 2  /* 屏幕 SDA = GPIO2 = ESP-01S pin 2 */
 
 const int CONFIG_HTTPPORT   = 80;
 const int CONFIG_HTTPSPORT  = 443;
