@@ -1,4 +1,5 @@
 # 桌面气象站 "天气魔方" | Desktop Weather Station "Weather Cube"
+<!-- 注：价格信息已注释隐藏（查价不准确，仅作参考不严谨）/ Note: price info commented out (inaccurate, not rigorous as reference) -->
 
 > **本项目基于开源项目 [ESP_weather_Cube](https://github.com/bilibilifmk/ESP_weather_Cube)（原作者：[发明控/bilibilifmk](https://github.com/bilibilifmk)）进行教学化改编，代码与资源与原仓库一致。**
 >
@@ -62,16 +63,16 @@ Upon completing this project, you will own a device that can:
 
 | 部件 Component | 规格 Specification | 数量 | 参考价格 Price | 购买建议 Source |
 |---------------|-------------------|------|--------------|----------------|
-| ESP-01S 模块 | ESP8266, 2MB Flash | 1 | 8 元 | 淘宝搜索"ESP-01S" |
-| SSD1306 OLED 屏 | 0.96寸 128x64 I2C, 蓝色/白色 | 1 | 12 元 | 淘宝搜索"0.96 OLED I2C" |
-| USB 转 ESP-01S 烧录器 | CH340G, 带开关 | 1 | 10 元 | 淘宝搜索"ESP-01S 烧录器" |
-| 面包板 | 400 孔 | 1 | 5 元 | 淘宝 |
-| 杜邦线 | 母对母 20cm | 10 根 | 5 元 | 淘宝 |
-| USB 数据线 | Micro-USB | 1 | 5 元 | 淘宝 |
-| **合计 Total** | | | **约 45 元** | **远低于 500 元预算** |
+| ESP-01S 模块 | ESP8266, 2MB Flash | 1 | <!-- 8 元 --> | 淘宝搜索"ESP-01S" |
+| SSD1306 OLED 屏 | 0.96寸 128x64 I2C, 蓝色/白色 | 1 | <!-- 12 元 --> | 淘宝搜索"0.96 OLED I2C" |
+| USB 转 ESP-01S 烧录器 | CH340G, 带开关 | 1 | <!-- 10 元 --> | 淘宝搜索"ESP-01S 烧录器" |
+| 面包板 | 400 孔 | 1 | <!-- 5 元 --> | 淘宝 |
+| 杜邦线 | 母对母 20cm | 10 根 | <!-- 5 元 --> | 淘宝 |
+| USB 数据线 | Micro-USB | 1 | <!-- 5 元 --> | 淘宝 |
+| **合计 Total** | | | <!-- **约 45 元** --> | <!-- **远低于 500 元预算** --> |
 
-> 注：ESP-01S 模块引脚较少（仅 8 个），接线简单，非常适合入门学习。如需扩展功能可换用 NodeMCU 开发板（约 15 元），引脚更丰富。
-> Note: The ESP-01S module has few pins (only 8), making wiring very simple and ideal for beginners. For expanded features, upgrade to a NodeMCU dev board (~15 CNY) with richer pin options.
+> 注：ESP-01S 模块引脚较少（仅 8 个），接线简单，非常适合入门学习。如需扩展功能可换用 NodeMCU 开发板（<!-- 约 15 元 -->），引脚更丰富。
+> Note: The ESP-01S module has few pins (only 8), making wiring very simple and ideal for beginners. For expanded features, upgrade to a NodeMCU dev board (<!-- ~15 CNY -->) with richer pin options.
 
 ## 软件环境 | Software Environment
 
@@ -254,10 +255,10 @@ A: 可以！课程 Day 1 从 Arduino IDE 安装和 Blink 程序开始，逐步�
 > Yes! Day 1 starts from Arduino IDE installation and the Blink program, gradually introducing all necessary knowledge. However, it is recommended to learn basic C syntax beforehand (variables, functions, if/else).
 
 **Q: ESP-01S 和 NodeMCU 应该选哪个？**
-A: 推荐 ESP-01S。引脚少（8 个）、接线简单、价格最低（8 元），非常适合入门。本项目的核心功能（OLED + WiFi）只需 4 根线即可完成。学完后如需扩展更多传感器，再换用 NodeMCU（15 元）。
+A: 推荐 ESP-01S。引脚少（8 个）、接线简单、价格最低（<!-- 8 元 -->），非常适合入门。本项目的核心功能（OLED + WiFi）只需 4 根线即可完成。学完后如需扩展更多传感器，再换用 NodeMCU（<!-- 15 元 -->）。
 
 > Should I choose ESP-01S or NodeMCU?
-> ESP-01S is recommended. Few pins (8), simple wiring, lowest price (8 CNY) -- perfect for beginners. The core features (OLED + WiFi) only need 4 wires. After mastering this, switch to NodeMCU (15 CNY) for more sensor expansions.
+> ESP-01S is recommended. Few pins (8), simple wiring, lowest price (<!-- 8 CNY -->) -- perfect for beginners. The core features (OLED + WiFi) only need 4 wires. After mastering this, switch to NodeMCU (<!-- 15 CNY -->) for more sensor expansions.
 
 **Q: 和风天气 API 免费吗？**
 A: 是的，和风天气提供免费开发者账户，每天最多 1000 次 API 调用。本设备每 30 分钟更新一次（每天 48 次），完全在免费额度内。
